@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
-  "apk": "EzberMatik-0.9.0.apk",
-  "notes": "- Ayarlar'a \"Güncelleme denetle\" düğmesi geldi. Yeni sürümler artık buradan iner."
+  "version": "0.10.0",
+  "apk": "EzberMatik-0.10.0.apk",
+  "notes": "- Ezber Defteri geldi: Kur'an, YouTube ve ses yer imlerinin hepsi tek ekranda. Dokununca tekrar hemen başlar."
 }
